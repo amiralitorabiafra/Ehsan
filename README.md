@@ -371,7 +371,7 @@ SOFTWARE.
 
 ## 🔗 لینک‌های مفید
 
-[📥 دانلود Installer](#) | [🐛 گزارش مشکل](#) | [💡 پیشنهاد ویژگی](#) | [📚 مستندات](#)
+[📥 دانلود Installer](https://github.com/amiralitorabiafra/Ehsan/releases) | [🐛 گزارش مشکل](#) | [💡 پیشنهاد ویژگی](#) | [📚 مستندات](#)
 
 </div>
 
